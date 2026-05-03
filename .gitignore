@@ -1,0 +1,9 @@
+# Local Gemini & SpecKit session data
+.gemini
+.gemini/
+.specify/memory/
+
+# Standard JS noise
+node_modules/
+dist/
+.env
